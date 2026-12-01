@@ -5,13 +5,13 @@
 class Openemail < Formula
   desc "Command-line client for the OpenEmail platform"
   homepage "https://github.com/Open-Email/cli"
-  version "0.7.1"
+  version "0.8.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Open-Email/cli/releases/download/v0.7.1/openemail_0.7.1_darwin_amd64.tar.gz"
-      sha256 "8f3076685ca711d79db1017f65a1e82e00dd449042522bfa2a22d00f1556eeef"
+      url "https://github.com/Open-Email/cli/releases/download/v0.8.0/openemail_0.8.0_darwin_amd64.tar.gz"
+      sha256 "fa683188b65733e5dedf91913cf93075cdf47d8e1e252710c31054169876231f"
 
       define_method(:install) do
         bin.install "openemail"
@@ -21,8 +21,8 @@ class Openemail < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Open-Email/cli/releases/download/v0.7.1/openemail_0.7.1_darwin_arm64.tar.gz"
-      sha256 "3224a2d17e559c9ffcd3d26dd94f2cbf153ec2abab1e53f271ce2b3f19dd559e"
+      url "https://github.com/Open-Email/cli/releases/download/v0.8.0/openemail_0.8.0_darwin_arm64.tar.gz"
+      sha256 "bde38fb105de5bf9b735a2249a6e24546ffd95a17e2d7304481648be2d0fd10f"
 
       define_method(:install) do
         bin.install "openemail"
@@ -35,8 +35,8 @@ class Openemail < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Open-Email/cli/releases/download/v0.7.1/openemail_0.7.1_linux_amd64.tar.gz"
-      sha256 "896bd230d92528be0043abe90c525d40e7c217d435d8a5578ae8077b0f982075"
+      url "https://github.com/Open-Email/cli/releases/download/v0.8.0/openemail_0.8.0_linux_amd64.tar.gz"
+      sha256 "03cdd553c706b90ca44ec680e3a28e3e15496cee69140aa054edb5fc73bcfc56"
       define_method(:install) do
         bin.install "openemail"
         bash_completion.install "completions/openemail.bash" => "openemail"
@@ -45,8 +45,8 @@ class Openemail < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Open-Email/cli/releases/download/v0.7.1/openemail_0.7.1_linux_arm64.tar.gz"
-      sha256 "f9c3ef903b2a3036b9e98c6ce84af67fb7f5fd0de7b9c5ecc8e31c9b2d3a87b8"
+      url "https://github.com/Open-Email/cli/releases/download/v0.8.0/openemail_0.8.0_linux_arm64.tar.gz"
+      sha256 "7d2471b0cbf5aaa11a216171ced13733b4ce8ef15666d76cfae1880b312076e1"
       define_method(:install) do
         bin.install "openemail"
         bash_completion.install "completions/openemail.bash" => "openemail"
